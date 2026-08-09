@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+.expo
+web-build
+.venv
+venv
+*.min.js
+.env
+*.env
